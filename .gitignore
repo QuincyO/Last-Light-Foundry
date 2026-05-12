@@ -1,0 +1,23 @@
+# Unreal Engine build output
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Generated solution and IDE files
+*.sln
+.vs/
+.idea/
+*.VC.db
+*.suo
+*.opensdf
+*.sdf
+
+# Plugin build artifacts (keep plugin source, ignore compiled output)
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# OS artifacts
+Thumbs.db
+.DS_Store
